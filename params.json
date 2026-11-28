@@ -1,13 +1,13 @@
 {
- "phi": 0.7416,
- "sigma": 0.01225,
- "n_cases": 107,
- "phi_direct": 0.5869,
- "phi_direct_se": 0.0875,
- "phi_post_sd": 0.059,
- "resid_rmse": 0.01238,
+ "phi": 0.7392,
+ "sigma": 0.0122,
+ "n_cases": 108,
+ "phi_direct": 0.5842,
+ "phi_direct_se": 0.0868,
+ "phi_post_sd": 0.0588,
+ "resid_rmse": 0.01233,
  "prior_phi": 0.871,
  "prior_sigma": 0.0103,
- "last_case": "2026-11-26",
- "updated": "2026-11-28T00:03:26Z"
+ "last_case": "2026-11-27",
+ "updated": "2026-11-28T18:57:12Z"
 }
