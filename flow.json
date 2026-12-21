@@ -1,7 +1,7 @@
 {
  "target": "2026-12-21",
  "live": true,
- "built": "Dec 20, 2026 at 22:54 UTC",
+ "built": "Dec 21, 2026 at 01:38 UTC",
  "forecast": {
   "today": 3.3424,
   "yesterday": 3.3491,
@@ -118,35 +118,35 @@
    "bid": 0.99,
    "ask": 1.0,
    "last": 0.99,
-   "volume": 1893.14,
-   "open_interest": 1393.14,
+   "volume": 2285.9,
+   "open_interest": 1785.9,
    "liquid": false
   },
   {
    "ticker": "KXAAAGASD-26DEC21-3.3350",
    "strike": 3.335,
-   "market_prob": 0.995,
+   "market_prob": 0.985,
    "model_prob": 0.4812313387399383,
-   "edge": -0.5137686612600617,
-   "bid": 0.99,
-   "ask": 1.0,
+   "edge": -0.5037686612600617,
+   "bid": 0.98,
+   "ask": 0.99,
    "last": 0.99,
-   "volume": 61418.43,
-   "open_interest": 37746.45,
+   "volume": 66920.65,
+   "open_interest": 40698.27,
    "liquid": false
   },
   {
    "ticker": "KXAAAGASD-26DEC21-3.3400",
    "strike": 3.34,
-   "market_prob": 0.015,
+   "market_prob": 0.02,
    "model_prob": 0.3197873877909282,
-   "edge": 0.3047873877909282,
-   "bid": 0.01,
+   "edge": 0.2997873877909282,
+   "bid": null,
    "ask": 0.02,
-   "last": 0.01,
-   "volume": 37229.47,
-   "open_interest": 24978.66,
-   "liquid": false
+   "last": 0.02,
+   "volume": 56317.89,
+   "open_interest": 33030.48,
+   "liquid": true
   },
   {
    "ticker": "KXAAAGASD-26DEC21-3.3450",
@@ -157,7 +157,7 @@
    "bid": null,
    "ask": 0.01,
    "last": 0.01,
-   "volume": 26383.06,
+   "volume": 29125.95,
    "open_interest": 16145.08,
    "liquid": false
   },
@@ -170,8 +170,8 @@
    "bid": null,
    "ask": 0.01,
    "last": 0.01,
-   "volume": 1624.33,
-   "open_interest": 1624.33,
+   "volume": 2091.92,
+   "open_interest": 2091.92,
    "liquid": false
   },
   {
@@ -237,18 +237,139 @@
   {
    "ticker": "KXAAAGASD-26DEC21-3.3800",
    "strike": 3.38,
-   "market_prob": null,
+   "market_prob": 0.01,
    "model_prob": 6.198657770661864e-05,
-   "edge": null,
+   "edge": -0.009938013422293382,
    "bid": null,
    "ask": 0.01,
-   "last": null,
-   "volume": 0.0,
-   "open_interest": 0.0
+   "last": 0.01,
+   "volume": 100.0,
+   "open_interest": 100.0,
+   "liquid": false
   }
  ],
- "best": null,
+ "best": {
+  "ticker": "KXAAAGASD-26DEC21-3.3400",
+  "strike": 3.34,
+  "market_prob": 0.02,
+  "model_prob": 0.3197873877909282,
+  "edge": 0.2997873877909282,
+  "bid": null,
+  "ask": 0.02,
+  "last": 0.02,
+  "volume": 56317.89,
+  "open_interest": 33030.48,
+  "liquid": true
+ },
  "trades": [
+  {
+   "ticker": "KXAAAGASD-26DEC21-3.3400",
+   "strike": 3.34,
+   "count": 2000.0,
+   "yes_price": 0.01,
+   "side": "no",
+   "block": false,
+   "time": "2026-12-21T00:46:53.312297Z"
+  },
+  {
+   "ticker": "KXAAAGASD-26DEC21-3.3400",
+   "strike": 3.34,
+   "count": 1060.0,
+   "yes_price": 0.01,
+   "side": "no",
+   "block": false,
+   "time": "2026-12-21T00:46:53.312297Z"
+  },
+  {
+   "ticker": "KXAAAGASD-26DEC21-3.3350",
+   "strike": 3.335,
+   "count": 806.0,
+   "yes_price": 0.98,
+   "side": "no",
+   "block": false,
+   "time": "2026-12-21T00:44:28.896195Z"
+  },
+  {
+   "ticker": "KXAAAGASD-26DEC21-3.3400",
+   "strike": 3.34,
+   "count": 1000.0,
+   "yes_price": 0.02,
+   "side": "yes",
+   "block": false,
+   "time": "2026-12-21T00:31:48.620948Z"
+  },
+  {
+   "ticker": "KXAAAGASD-26DEC21-3.3400",
+   "strike": 3.34,
+   "count": 1716.64,
+   "yes_price": 0.02,
+   "side": "yes",
+   "block": false,
+   "time": "2026-12-21T00:31:48.620948Z"
+  },
+  {
+   "ticker": "KXAAAGASD-26DEC21-3.3400",
+   "strike": 3.34,
+   "count": 1018.0,
+   "yes_price": 0.02,
+   "side": "yes",
+   "block": false,
+   "time": "2026-12-21T00:31:48.620948Z"
+  },
+  {
+   "ticker": "KXAAAGASD-26DEC21-3.3350",
+   "strike": 3.335,
+   "count": 1024.91,
+   "yes_price": 0.99,
+   "side": "yes",
+   "block": false,
+   "time": "2026-12-21T00:30:59.906743Z"
+  },
+  {
+   "ticker": "KXAAAGASD-26DEC21-3.3400",
+   "strike": 3.34,
+   "count": 1500.0,
+   "yes_price": 0.01,
+   "side": "no",
+   "block": false,
+   "time": "2026-12-21T00:30:56.190238Z"
+  },
+  {
+   "ticker": "KXAAAGASD-26DEC21-3.3400",
+   "strike": 3.34,
+   "count": 1033.0,
+   "yes_price": 0.01,
+   "side": "no",
+   "block": false,
+   "time": "2026-12-21T00:30:56.190238Z"
+  },
+  {
+   "ticker": "KXAAAGASD-26DEC21-3.3450",
+   "strike": 3.345,
+   "count": 1306.68,
+   "yes_price": 0.01,
+   "side": "yes",
+   "block": false,
+   "time": "2026-12-20T23:16:34.502345Z"
+  },
+  {
+   "ticker": "KXAAAGASD-26DEC21-3.3400",
+   "strike": 3.34,
+   "count": 859.8,
+   "yes_price": 0.02,
+   "side": "yes",
+   "block": false,
+   "time": "2026-12-20T23:16:02.754659Z"
+  },
+  {
+   "ticker": "KXAAAGASD-26DEC21-3.3400",
+   "strike": 3.34,
+   "count": 982.0,
+   "yes_price": 0.01,
+   "side": "no",
+   "block": false,
+   "time": "2026-12-20T23:07:33.921321Z"
+  },
   {
    "ticker": "KXAAAGASD-26DEC21-3.3400",
    "strike": 3.34,
@@ -322,6 +443,15 @@
    "time": "2026-12-20T22:21:29.576478Z"
   },
   {
+   "ticker": "KXAAAGASD-26DEC21-3.3350",
+   "strike": 3.335,
+   "count": 849.03,
+   "yes_price": 0.99,
+   "side": "yes",
+   "block": false,
+   "time": "2026-12-20T22:21:29.576478Z"
+  },
+  {
    "ticker": "KXAAAGASD-26DEC21-3.3400",
    "strike": 3.34,
    "count": 1024.0,
@@ -367,6 +497,15 @@
    "time": "2026-12-20T20:38:44.917936Z"
   },
   {
+   "ticker": "KXAAAGASD-26DEC21-3.3450",
+   "strike": 3.345,
+   "count": 935.8,
+   "yes_price": 0.02,
+   "side": "yes",
+   "block": false,
+   "time": "2026-12-20T20:11:00.733568Z"
+  },
+  {
    "ticker": "KXAAAGASD-26DEC21-3.3350",
    "strike": 3.335,
    "count": 1103.88,
@@ -383,15 +522,6 @@
    "side": "no",
    "block": false,
    "time": "2026-12-20T19:50:05.127469Z"
-  },
-  {
-   "ticker": "KXAAAGASD-26DEC21-3.3400",
-   "strike": 3.34,
-   "count": 1051.0,
-   "yes_price": 0.09,
-   "side": "no",
-   "block": false,
-   "time": "2026-12-20T19:15:38.143505Z"
   },
   {
    "ticker": "KXAAAGASD-26DEC21-3.3350",
@@ -439,51 +569,6 @@
    "time": "2026-12-20T18:33:47.32992Z"
   },
   {
-   "ticker": "KXAAAGASD-26DEC21-3.3400",
-   "strike": 3.34,
-   "count": 1007.0,
-   "yes_price": 0.1,
-   "side": "no",
-   "block": false,
-   "time": "2026-12-20T18:25:42.245359Z"
-  },
-  {
-   "ticker": "KXAAAGASD-26DEC21-3.3400",
-   "strike": 3.34,
-   "count": 1004.0,
-   "yes_price": 0.08,
-   "side": "no",
-   "block": false,
-   "time": "2026-12-20T18:25:42.245359Z"
-  },
-  {
-   "ticker": "KXAAAGASD-26DEC21-3.3400",
-   "strike": 3.34,
-   "count": 1016.0,
-   "yes_price": 0.13,
-   "side": "no",
-   "block": false,
-   "time": "2026-12-20T18:06:05.670427Z"
-  },
-  {
-   "ticker": "KXAAAGASD-26DEC21-3.3400",
-   "strike": 3.34,
-   "count": 1030.0,
-   "yes_price": 0.12,
-   "side": "no",
-   "block": false,
-   "time": "2026-12-20T18:06:05.670427Z"
-  },
-  {
-   "ticker": "KXAAAGASD-26DEC21-3.3400",
-   "strike": 3.34,
-   "count": 2025.0,
-   "yes_price": 0.12,
-   "side": "no",
-   "block": false,
-   "time": "2026-12-20T18:06:05.670427Z"
-  },
-  {
    "ticker": "KXAAAGASD-26DEC21-3.3350",
    "strike": 3.335,
    "count": 1000.0,
@@ -511,15 +596,6 @@
    "time": "2026-12-20T18:03:31.364964Z"
   },
   {
-   "ticker": "KXAAAGASD-26DEC21-3.3400",
-   "strike": 3.34,
-   "count": 1000.0,
-   "yes_price": 0.17,
-   "side": "yes",
-   "block": false,
-   "time": "2026-12-20T16:47:51.519325Z"
-  },
-  {
    "ticker": "KXAAAGASD-26DEC21-3.3350",
    "strike": 3.335,
    "count": 1230.44,
@@ -527,15 +603,6 @@
    "side": "no",
    "block": false,
    "time": "2026-12-20T16:46:55.750921Z"
-  },
-  {
-   "ticker": "KXAAAGASD-26DEC21-3.3400",
-   "strike": 3.34,
-   "count": 962.0,
-   "yes_price": 0.19,
-   "side": "no",
-   "block": false,
-   "time": "2026-12-20T16:42:16.952254Z"
   },
   {
    "ticker": "KXAAAGASD-26DEC21-3.3350",
@@ -554,64 +621,10 @@
    "side": "no",
    "block": false,
    "time": "2026-12-20T16:37:16.156824Z"
-  },
-  {
-   "ticker": "KXAAAGASD-26DEC21-3.3350",
-   "strike": 3.335,
-   "count": 1047.0,
-   "yes_price": 0.97,
-   "side": "yes",
-   "block": false,
-   "time": "2026-12-20T16:29:42.211386Z"
-  },
-  {
-   "ticker": "KXAAAGASD-26DEC21-3.3350",
-   "strike": 3.335,
-   "count": 1017.42,
-   "yes_price": 0.96,
-   "side": "no",
-   "block": false,
-   "time": "2026-12-20T16:23:18.125261Z"
-  },
-  {
-   "ticker": "KXAAAGASD-26DEC21-3.3450",
-   "strike": 3.345,
-   "count": 1029.0,
-   "yes_price": 0.01,
-   "side": "no",
-   "block": false,
-   "time": "2026-12-20T16:00:08.181617Z"
-  },
-  {
-   "ticker": "KXAAAGASD-26DEC21-3.3450",
-   "strike": 3.345,
-   "count": 2000.0,
-   "yes_price": 0.01,
-   "side": "no",
-   "block": false,
-   "time": "2026-12-20T16:00:08.181617Z"
-  },
-  {
-   "ticker": "KXAAAGASD-26DEC21-3.3450",
-   "strike": 3.345,
-   "count": 2000.0,
-   "yes_price": 0.01,
-   "side": "no",
-   "block": false,
-   "time": "2026-12-20T16:00:08.181617Z"
-  },
-  {
-   "ticker": "KXAAAGASD-26DEC21-3.3450",
-   "strike": 3.345,
-   "count": 1000.0,
-   "yes_price": 0.01,
-   "side": "no",
-   "block": false,
-   "time": "2026-12-20T16:00:08.181617Z"
   }
  ],
- "trade_threshold": 941.47,
- "n_trades_scanned": 526,
+ "trade_threshold": 806.0,
+ "n_trades_scanned": 543,
  "cftc": {
   "RBOB Gasoline": {
    "report_date": "2026-12-16",
